@@ -1,0 +1,512 @@
+ATIVIDADE – CRIANDO UM SITE SOBRE A ÁGUA
+Tema: Água: cuidar, reutilizar e preservar
+Nesta atividade, vamos criar uma página na internet sobre a água. Vamos utilizar os códigos que já aprendemos nas aulas de HTML, CSS e JavaScript. Siga o passo a passo e, no final, sua página deverá ficar parecida com o modelo apresentado pelo professor.
+PARTE 1 – PARA QUEM NÃO TEM O CÓDIGO COMPLETO
+Se você já possui o código das aulas anteriores, pode utilizá-lo. Se perdeu o código ou ele está incompleto, copie o código abaixo para começar a atividade. Não altere o código inteiro de uma vez. Primeiro copie exatamente como está. Depois, vamos modificá-lo juntos.
+<!DOCTYPE html>
+<html lang="pt-br">
+
+
+<head>
+   <meta charset="UTF-8">
+   <meta http-equiv="X-UA-Compatible" content="IE=edge">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+
+   <title>Conhecendo o Meio Ambiente</title>
+
+
+   <style>
+
+
+       header {
+           background-color: #1769aa;
+           color: white;
+           text-align: center;
+           max-width: 800px;
+           margin: 0 auto;
+           border: 5px solid #0c0303;
+           padding: 16px;
+       }
+
+
+       main {
+           background-color: #fdfdfd;
+           color: #160505;
+           max-width: 800px;
+           margin: 0 auto;
+           padding: 16px;
+       }
+
+
+       article {
+           display: flex;
+           margin-bottom: 20px;
+           border: 2px solid #cccccc;
+           padding: 10px;
+       }
+
+
+       img {
+           width: 200px;
+           height: 200px;
+       }
+
+
+       .autor {
+           font-weight: bold;
+       }
+
+
+       button {
+           width: 80px;
+           height: 40px;
+           border: 1px solid #0c0303;
+       }
+
+
+   </style>
+</head>
+
+
+<body>
+
+
+   <header>
+
+
+       <h1>Conhecendo o Meio Ambiente</h1>
+
+
+       <p>Pequenas atitudes fazem a diferença!</p>
+
+
+   </header>
+
+
+   <main>
+
+
+       <article>
+
+
+           <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e" alt="Natureza">
+
+
+           <div>
+
+
+               <h2>Cuidar da natureza</h2>
+
+
+               <p class="autor">Por: Turma do 1º Ano</p>
+
+
+               <p>A natureza é importante para a nossa vida.</p>
+
+
+               <button>❤️<span>0</span></button>
+
+
+               <button>💧<span>0</span></button>
+
+
+           </div>
+
+
+       </article>
+
+
+
+
+       <article>
+
+
+           <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e" alt="Floresta">
+
+
+           <div>
+
+
+               <h2>Preservar o meio ambiente</h2>
+
+
+               <p class="autor">Por: Turma do 1º Ano</p>
+
+
+               <p>Todos podemos ajudar a preservar o meio ambiente.</p>
+
+
+               <button>❤️<span>0</span></button>
+
+
+               <button>💧<span>0</span></button>
+
+
+           </div>
+
+
+       </article>
+
+
+
+
+       <article>
+
+
+           <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7" alt="Paisagem">
+
+
+           <div>
+
+
+               <h2>Pequenas atitudes</h2>
+
+
+               <p class="autor">Por: Turma do 1º Ano</p>
+
+
+               <p>Pequenas atitudes podem ajudar o nosso planeta.</p>
+
+
+               <button>❤️<span>0</span></button>
+
+
+               <button>💧<span>0</span></button>
+
+
+           </div>
+
+
+       </article>
+
+
+
+
+       <article>
+
+
+           <img src="https://images.unsplash.com/photo-1470770841072-f978cf4d019e" alt="Paisagem natural">
+
+
+           <div>
+
+
+               <h2>O planeta precisa de nós</h2>
+
+
+               <p class="autor">Por: Turma do 1º Ano</p>
+
+
+               <p>Cuidar do planeta é responsabilidade de todos.</p>
+
+
+               <button>❤️<span>0</span></button>
+
+
+               <button>💧<span>0</span></button>
+
+
+           </div>
+
+
+       </article>
+
+
+
+
+       <article>
+
+
+           <img src="https://images.unsplash.com/photo-1501854140801-50d01698950b" alt="Natureza">
+
+
+           <div>
+
+
+               <h2>Um futuro melhor</h2>
+
+
+               <p class="autor">Por: Turma do 1º Ano</p>
+
+
+               <p>As nossas escolhas podem ajudar a construir um futuro melhor.</p>
+
+
+               <button>❤️<span>0</span></button>
+
+
+               <button>💧<span>0</span></button>
+
+
+           </div>
+
+
+       </article>
+
+
+
+
+       <article>
+
+
+           <img src="https://images.unsplash.com/photo-1448375240586-882707db888b" alt="Floresta">
+
+
+           <div>
+
+
+               <h2>Faça sua parte!</h2>
+
+
+               <p class="autor">Por: Turma do 1º Ano</p>
+
+
+               <p>Comece hoje com pequenas atitudes.</p>
+
+
+               <button>❤️<span>0</span></button>
+
+
+               <button>💧<span>0</span></button>
+
+
+           </div>
+
+
+       </article>
+
+
+   </main>
+
+
+   <script>
+
+
+       const botoes = document.querySelectorAll("button");
+
+
+      botoes.forEach(function (botao) {
+let curtiu = false;
+
+
+botao.addEventListener("click", botaoClicado);
+
+
+function botaoClicado() {
+console.log("fui clicado");
+let texto = botao.querySelector("span");
+
+
+if (curtiu === false) {
+texto.textContent++;
+curtiu = true;
+} else {
+texto.textContent--;
+curtiu = false;
+}
+}
+});
+
+
+   </script>
+
+
+</body>
+
+
+</html>
+       
+
+
+PARTE 2 – TESTANDO O CÓDIGO
+Depois de copiar o código, abra a página no navegador. Você deverá visualizar um cabeçalho, textos, imagens, botões e números nos botões. Clique em um dos botões e observe o número.
+PERGUNTA 1
+O que acontece quando clicamos no botão 2 vezes?
+Se clicarmos uma vez o número fica 1, mas se clicarmos de novo o número volta para zero
+PERGUNTA 2
+ 
+
+PARTE 3 – AGORA COMEÇA O DESAFIO
+O exemplo acima fala sobre meio ambiente. Mas nosso objetivo será criar uma página sobre:
+ÁGUA: CUIDAR, REUTILIZAR E PRESERVAR
+Você irá transformar o conteúdo da página. Não apague a estrutura do código. Você vai alterar somente os textos, imagens e algumas cores.
+PARTE 4 – ALTERANDO O TÍTULO DA PÁGINA
+Procure:
+<title>Conhecendo o Meio Ambiente</title>
+
+Troque por: (Sugestão) Use sua criatividade
+<title>Água: cuidar e preservar</title>
+PARTE 5 – ALTERANDO O CABEÇALHO
+Procure:
+<h1>Conhecendo o Meio Ambiente</h1>
+<p>Pequenas atitudes fazem a diferença!</p>
+
+Troque por:(Sugestão) Use sua criatividade
+<h1>Água: cuidar e preservar</h1>
+<p>Pequenas atitudes podem fazer a diferença!</p>
+PARTE 6 – PRIMEIRO ARTIGO
+Troque:
+<h2>Cuidar da natureza</h2>
+
+Por:(Sugestão) Use sua criatividade
+<h2>Por que precisamos cuidar da água?</h2>
+
+Troque o texto:
+<p>A natureza é importante para a nossa vida.</p>
+
+Por:(Sugestão) Use sua criatividade
+<p>A água é essencial para a vida e precisamos evitar seu desperdício.</p>
+PARTE 7 – PRIMEIRA IMAGEM
+No primeiro artigo existe:
+<img src="..." alt="Natureza">
+
+Procure uma imagem relacionada à água. Você pode pesquisar por:
+- água;
+- economia de água;
+- torneira;
+- água potável;
+- preservação da água.
+
+Substitua o endereço da imagem pelo endereço da imagem escolhida.
+Depois altere o texto do alt para algo relacionado à sua imagem.
+Exemplo:
+alt="Água saindo de uma torneira"(Sugestão) Use sua criatividade
+PARTE 8 – SEGUNDO ARTIGO
+Troque:
+<h2>Preservar o meio ambiente</h2>
+
+Por:(Sugestão) Use sua criatividade
+<h2>Como podemos economizar água?</h2>
+
+Troque o parágrafo por:
+<p>Podemos economizar água fechando a torneira e evitando desperdícios.</p>
+
+Troque também a imagem por uma imagem relacionada à economia de água.
+PARTE 9 – TERCEIRO ARTIGO
+Troque:
+<h2>Pequenas atitudes</h2>
+
+Por:(Sugestão) Use sua criatividade
+<h2>Reúso da água</h2>
+
+Troque o parágrafo por:(Sugestão) Use sua criatividade
+<p>Reusar a água significa aproveitar novamente uma água que ainda pode ser utilizada.</p>
+
+Escolha uma imagem relacionada ao reúso da água.
+PARTE 10 – QUARTO ARTIGO
+Troque:
+<h2>O planeta precisa de nós</h2>
+
+Por:(Sugestão) Use sua criatividade
+<h2>Aproveitamento da água da chuva</h2>
+
+Troque o texto por:
+<p>A água da chuva pode ser aproveitada em algumas atividades que não precisam de água potável.</p>
+
+Escolha uma imagem relacionada à água da chuva.
+PARTE 11 – QUINTO ARTIGO
+Troque:
+<h2>Um futuro melhor</h2>
+
+Por:(Sugestão) Use sua criatividade
+<h2>O problema do desperdício</h2>
+
+Troque o texto por:
+<p>Desperdiçar água significa utilizar mais água do que realmente precisamos.</p>
+
+Escolha uma imagem que represente desperdício de água.
+PARTE 12 – SEXTO ARTIGO
+No último artigo, mantenha:
+<h2>Faça sua parte!</h2>
+
+Escreva uma mensagem para convencer as pessoas a cuidarem da água.
+Você pode usar:
+<p>Cuidar da água é responsabilidade de todos. Comece hoje com pequenas atitudes.</p>
+
+Ou criar sua própria mensagem.
+
+Escolha uma imagem para representar a importância de cuidar da água.
+PARTE 13 – ALTERANDO AS CORES
+Procure:
+header {
+   background-color: #1769aa;
+
+Você pode escolher uma cor azul diferente.
+
+Depois observe o resultado.
+
+Também pode alterar:
+main {
+   background-color: #fdfdfd;
+
+Escolha uma cor clara.(Sugestão) Use sua criatividade
+
+Não altere todos os códigos de uma vez. Faça uma alteração e veja o resultado.
+PARTE 14 – OS BOTÕES
+Você já conhece os botões:
+<button>❤️<span>0</span></button>
+<button>💧<span>0</span></button>
+
+Não precisamos criar um JavaScript novo.
+
+
+Faça um teste: clique várias vezes e observe o número.
+PERGUNTAS DA ATIVIDADE
+PERGUNTA 1
+Para que serve a tag <article> usada na estrutura da página e qual é a vantagem de utilizá-la em vez de uma tag <div> comum? 
+________________________________________________________________________________
+________________________________________________________________________________
+PERGUNTA 2
+Por que o texto que aparece dentro de <title> deve estar relacionado ao assunto da página?
+________________________________________________________________________________
+________________________________________________________________________________
+PERGUNTA 3
+Por que a água é importante para a vida?
+________________________________________________________________________________
+________________________________________________________________________________
+PERGUNTA 4
+Qual imagem você escolheu para o primeiro artigo? Por que você escolheu essa imagem?
+________________________________________________________________________________
+________________________________________________________________________________
+________________________________________________________________________________
+PERGUNTA 5
+Escreva duas atitudes que ajudam a economizar água.
+________________________________________________________________________________
+________________________________________________________________________________
+________________________________________________________________________________
+PERGUNTA 6
+O que significa, com suas palavras, reutilizar a água?
+________________________________________________________________________________
+________________________________________________________________________________
+PERGUNTA 7
+Cite uma atividade em que a água da chuva poderia ser aproveitada.
+________________________________________________________________________________
+________________________________________________________________________________
+PERGUNTA 8
+Você já viu alguma situação de desperdício de água? Qual?
+________________________________________________________________________________
+________________________________________________________________________________
+________________________________________________________________________________
+PERGUNTA 9
+Se uma pessoa entrar no seu site por apenas um minuto, qual informação sobre a água você gostaria que ela levasse consigo?
+________________________________________________________________________________
+________________________________________________________________________________
+________________________________________________________________________________
+________________________________________________________________________________
+
+
+
+Agora olhe para sua página. Ela deve possuir:
+☐ Um título relacionado à água.
+☐ Um cabeçalho.
+☐ 6 artigos.
+☐ 6 imagens relacionadas à água.
+☐ Textos sobre diferentes assuntos relacionados à água.
+☐ Botões.
+☐ Cores relacionadas ao tema.
+☐ Uma mensagem de conscientização.
+
+
+Nome(s): Maria Julia Barbosa da Silva
+Turma: 1 ano   Data: 14/08/2026
